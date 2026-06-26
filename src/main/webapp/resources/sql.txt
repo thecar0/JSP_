@@ -1,0 +1,61 @@
+-- 2026.06.17
+-- DB 생성2026
+
+-- root 계정으로 생성
+-- jspdb / jspUser / mysql
+create database jspdb;
+
+use mysql;
+
+create user 'jspUser'@'localhost' identified by 'mysql';
+
+grant all privileges on jspdb.*to'jspUser'@'localhost';
+
+flush privileges;
+
+-- jspUser로 접속
+-- board table 생성
+use jspdb;
+
+create table board(
+bno int not null auto_increment,
+title varchar(100) not null,
+writer varchar(100) not null,
+contents text,
+regdate datetime default now(),
+moddate datetime default now(),
+primary key(bno));
+
+
+-- 2026.06.19
+-- DB 생성2026
+
+-- jspUser로 접속
+-- user table 생성
+use jspdb;
+
+create table user(
+id varchar(100) not null,
+pw varchar(100) not null,
+email varchar(100) not null,
+phone varchar(100),
+regdate datetime default now(),
+moddate datetime default now(),
+lastlogin datetime default now(),
+primary key(id));
+
+
+-- 2026.06.23
+-- comment table 생성
+create table comment(
+cno int not null auto_increment,
+bno int not null,
+writer varchar(100) not null,
+contents varchar(1000) not null,
+regdate datetime default now(),
+primary key(cno));
+
+
+-- 2026.06.24
+-- imageFile 칼럼 추가
+alter table board add imagefile varchar(500);

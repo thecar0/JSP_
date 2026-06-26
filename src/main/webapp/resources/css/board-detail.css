@@ -1,0 +1,99 @@
+@charset "UTF-8";
+
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pretendard", "Apple SD Gothic Neo", Arial, sans-serif;
+}
+
+body {
+    background: #f5f6f8;
+    padding: 40px;
+    color: #333;
+}
+
+/* wrapper */
+.detail-box {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 36px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* title */
+.detail-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* meta info */
+.detail-meta {
+    font-size: 13px;
+    color: #636e72;
+    margin-bottom: 24px;
+}
+
+.detail-meta span {
+    margin-right: 14px;
+}
+
+/* content */
+.detail-content {
+    min-height: 200px;
+    padding: 20px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 30px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+/* buttons */
+.btn-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-left,
+.btn-right {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 18px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-list {
+    background: #b2bec3;
+    color: #2d3436;
+}
+
+.btn-edit {
+    background: #0984e3;
+    color: #fff;
+}
+
+.btn-delete {
+    background: #d63031;
+    color: #fff;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.detail-content img {
+	width: 400px;
+	height: auto;
+}

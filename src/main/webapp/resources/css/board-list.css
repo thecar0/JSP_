@@ -1,0 +1,84 @@
+@charset "UTF-8";
+
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pretendard", "Apple SD Gothic Neo", Arial, sans-serif;
+}
+
+body {
+    background: #f5f6f8;
+    padding: 40px;
+    color: #333;
+}
+
+/* wrapper */
+.list-box {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.list-box h1 {
+    margin-bottom: 20px;
+}
+
+/* header */
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-home {
+    padding: 8px 16px;
+    background: #636e72;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid #636e72;
+}
+
+.btn-home:hover {
+    opacity: 0.9;
+}
+
+/* list item */
+.post-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.post-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.post-title a {
+    color: #0984e3;
+    text-decoration: none;
+}
+
+.post-title a:hover {
+    text-decoration: underline;
+}
+
+.post-meta {
+    font-size: 13px;
+    color: #636e72;
+}
+
+.post-meta span {
+    margin-right: 12px;
+}
